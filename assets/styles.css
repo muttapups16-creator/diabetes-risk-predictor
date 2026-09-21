@@ -1,0 +1,26 @@
+:root {
+  --primary: #0f4c5c;
+  --accent: #2a9d8f;
+  --surface: #f6f8fa;
+}
+
+.stApp {
+  background: #ffffff;
+}
+
+h1, h2, h3 {
+  color: var(--primary);
+}
+
+[data-testid="stMetric"] {
+  background: var(--surface);
+  border: 1px solid #d9e2e6;
+  border-radius: 10px;
+  padding: 0.9rem;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+  border-radius: 8px;
+  font-weight: 600;
+}

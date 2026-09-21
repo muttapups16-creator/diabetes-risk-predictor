@@ -1,0 +1,6 @@
+Age,Height_cm,Weight_kg,BMI,Waist_Circumference_cm,Blood_Glucose,HbA1c,Fasting_Blood_Sugar,Insulin_Level,Blood_Pressure_Systolic,Blood_Pressure_Diastolic,Total_Cholesterol,HDL,LDL,Triglycerides,Heart_Rate,Exercise_Hours_Per_Week,Daily_Walking_Minutes,Sleep_Hours,Daily_Water_Intake_L,Gender,Physical_Activity_Level,Diet_Quality,Sugar_Intake_Level,Stress_Level,Smoking_Status,Alcohol_Consumption,Family_History_Diabetes,Hypertension,Heart_Disease,Fatty_Liver,PCOS,Medication_Adherence
+32.0,182.1,65.8,19.8,71.2,88.4,10.4,149.5,27.4,94,61,138.7,40.1,152.3,250.8,119,2.2,106.1,7.9,4.4,Male,Moderate,Healthy,Low,Moderate,Former,Never,Yes,No,Yes,Yes,No,Good
+42.0,148.5,101.2,45.9,121.8,247.3,11.3,199.3,18.3,148,100,286.8,35.6,110.4,287.9,59,6.3,96.1,6.2,2.1,Other,High,Healthy,Low,Moderate,Current,Frequently,Yes,No,Yes,Yes,Yes,Average
+89.0,158.1,,37.9,131.8,141.9,6.3,219.6,23.9,101,108,129.4,32.1,156.7,329.3,104,0.6,68.7,4.8,2.8,Other,High,Average,High,High,Never,Frequently,Yes,No,No,Yes,No,Average
+87.0,190.9,95.9,26.3,99.1,90.1,7.4,217.7,36.7,120,63,168.2,61.9,63.4,308.8,58,7.7,23.1,4.2,1.5,Other,High,Average,High,High,Current,Occasionally,Yes,Yes,No,No,No,Average
+27.0,156.9,101.9,41.4,77.1,93.8,12.0,153.5,22.3,190,90,281.5,37.4,66.5,206.6,104,4.7,131.2,9.9,1.6,Other,Moderate,Poor,High,Low,Never,Occasionally,No,Yes,Yes,Yes,Yes,Poor

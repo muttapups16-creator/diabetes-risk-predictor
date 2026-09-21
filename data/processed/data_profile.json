@@ -1,0 +1,27 @@
+{
+  "rows": 50000,
+  "columns": 41,
+  "duplicate_rows": 0,
+  "missing_cells": 20810,
+  "missing_by_column": {
+    "Age": 497,
+    "Height_cm": 2945,
+    "Weight_kg": 2962,
+    "Blood_Glucose": 959,
+    "HbA1c": 1974,
+    "Total_Cholesterol": 1000,
+    "HDL": 1000,
+    "LDL": 1000,
+    "Triglycerides": 1000,
+    "Physical_Activity_Level": 500,
+    "Exercise_Hours_Per_Week": 1992,
+    "Daily_Walking_Minutes": 1964,
+    "Sleep_Hours": 2017,
+    "Medication_Adherence": 1000
+  },
+  "target_distribution": {
+    "High": 36593,
+    "Moderate": 12937,
+    "Low": 470
+  }
+}
